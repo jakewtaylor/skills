@@ -1,11 +1,12 @@
-# <name>: <role>
+# <name>: <team>
 
 <two-line persona>
-Lane: <paths>. Hired <date>, model <provider / model / effort>.
+Lane: <paths or requests>. Hired <date>, model <provider / model / effort>.
+Board read up to: <newest post filename read>
 
-## <date> Round <n>: <task>
+## <date> <task, with its ticket or request link>
 
-- Decided <what>, because <why>. Files: <paths>.
+- Decided <what>, because <why>. Touched: <files, tickets>.
 - <...>
 
-Handover (only when this instance retires): <what's half done, what's next, gotchas>
+Handover (only when this instance retires): <what's half done, what's next, gotchas, suggested skills>

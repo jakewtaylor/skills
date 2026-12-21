@@ -4,25 +4,34 @@
 
 <2-3 sentences, in the CEO's own words where possible>
 
-## Stack
+## Project
 
-<language, framework, how to run, how to test, where the tunables page is>
+Repo: <owner/repo>. Main checkout: <path>. Studio files: <$STUDIO>.
+Stack: <backend>, <frontend>. Run: <command>. Test: <command>.
+Deploys to: <where, and the infra client file if any>.
 
-## Milestones
+## Standing permissions
 
-1. [ ] <milestone 1: small, runnable>
-2. [ ] <milestone 2>
+What the CEO has said the studio may do without asking. Empty means ask.
 
-Current milestone: <n>. Current round: <n>.
+- <e.g. "merge app PRs once QA passes", "skip the spec checkpoint for bug fixes">
+
+## Requests
+
+| Request | Product owner | Phase | Map / spec | Integration branch | PR |
+|---|---|---|---|---|---|
+| <short name> | <name> | intake / discovery / spec / checkpoint / build / verify / ship / done | <links> | <branch> | <link> |
+
+Phases follow the pipeline in the studio skill.
+
+## Waiting on the CEO
+
+- <question or checklist, with the request it blocks>
 
 ## Round in flight
 
-| Agent | Task | Branch | Status |
+| Agent | Task | Branch or ticket | Status |
 |---|---|---|---|
-
-## Open decisions
-
-- <question only the CEO can answer>
 
 ## CEO's last request
 
@@ -30,6 +39,6 @@ Current milestone: <n>. Current round: <n>.
 
 ## Glossary
 
-The CEO's names for things, which the studio uses too.
+The CEO's names for things, which the studio uses too. Domain terms the product owners settle go in the repo's `GLOSSARY.md` instead.
 
 - <term>: <meaning>
