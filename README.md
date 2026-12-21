@@ -18,6 +18,7 @@ npx skills add jakewtaylor/skills --skill remind-me -g -a claude-code
 | --- | --- |
 | [remind-me](skills/remind-me/SKILL.md) | Capture a personal todo or reminder in Todoist. |
 | [daily-log](skills/daily-log/SKILL.md) | Add an entry to a project's daily work log in Obsidian. |
+| [studio](skills/studio/SKILL.md) | Build a project with a studio of named agents across Claude, Codex and Gemini, run by a director that only delegates. |
 
 ## Adding a skill
 
