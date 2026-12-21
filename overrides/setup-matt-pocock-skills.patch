@@ -1,0 +1,11 @@
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -1,7 +1,6 @@
+ ---
+ name: setup-matt-pocock-skills
+-description: "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills."
+-disable-model-invocation: true
++description: "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Use when the user or a task brief asks to set up these skills in a repo, or when another of these skills finds no issue tracker configured. Run once per repo."
+ ---
+ 
+ # Setup Matt Pocock's Skills

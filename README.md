@@ -18,6 +18,7 @@ npx skills add jakewtaylor/skills --skill remind-me -g -a claude-code
 | --- | --- |
 | [remind-me](skills/remind-me/SKILL.md) | Capture a personal todo or reminder in Todoist. |
 | [daily-log](skills/daily-log/SKILL.md) | Add an entry to a project's daily work log in Obsidian. |
+| [studio](skills/studio/SKILL.md) | Run a studio of named agents in one pnpm + Turborepo monorepo: a director delegates to product owners (Matt Pocock's wayfinder, grilling and spec skills), research, backend, frontend, QA and devops teams across Claude, Codex and Gemini. Each team sees only its own code and asks the others on a notice board. |
 
 ## Adding a skill
 
@@ -36,6 +37,8 @@ Rerun it to pull upstream updates. Each run reinstalls a clean upstream copy and
 | Skill | Upstream | Override |
 | --- | --- | --- |
 | unslop | `cursor/plugins`, `pstack/skills/unslop` | Model-invocable, with a description that covers all prose. |
+| wayfinder, to-spec, to-tickets, implement-spec, implement, handoff, setup-matt-pocock-skills | `mattpocock/skills` | Model-invocable, so the studio's agents can run them, with descriptions that say when to use them. |
+| grilling, domain-modeling, tdd, research, code-review, prototype, diagnosing-bugs, codebase-design | `mattpocock/skills` | None. Installed alongside for the studio. |
 
 ### Change an override or regenerate a patch
 

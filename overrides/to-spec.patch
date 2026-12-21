@@ -1,0 +1,11 @@
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -1,7 +1,6 @@
+ ---
+ name: to-spec
+-description: "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed."
+-disable-model-invocation: true
++description: "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what has already been discussed and decided. Use when the user or a task brief asks for a spec, or when a wayfinder map you were told to work has reached its destination."
+ ---
+ 
+ This skill takes the current conversation context and codebase understanding and produces a spec. Do NOT interview the user; just synthesize what you already know.

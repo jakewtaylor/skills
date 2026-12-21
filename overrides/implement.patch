@@ -1,0 +1,11 @@
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -1,7 +1,6 @@
+ ---
+ name: implement
+-description: "Implement a piece of work based on a spec or set of tickets."
+-disable-model-invocation: true
++description: Implement a piece of work from a spec or ticket, test-first at the agreed seams, then commit and review it. Use when the user or a task brief hands you a ticket or spec to build.
+ ---
+ 
+ Implement the work described by the user in the spec or tickets.
