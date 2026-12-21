@@ -37,6 +37,8 @@ Rerun it to pull upstream updates. Each run reinstalls a clean upstream copy and
 | Skill | Upstream | Override |
 | --- | --- | --- |
 | unslop | `cursor/plugins`, `pstack/skills/unslop` | Model-invocable, with a description that covers all prose. |
+| wayfinder, to-spec, to-tickets, implement-spec, implement, handoff, setup-matt-pocock-skills | `mattpocock/skills` | Model-invocable, so the studio's agents can run them, with descriptions that say when to use them. |
+| grilling, domain-modeling, tdd, research, code-review, prototype, diagnosing-bugs, codebase-design | `mattpocock/skills` | None. Installed alongside for the studio. |
 
 ### Change an override or regenerate a patch
 

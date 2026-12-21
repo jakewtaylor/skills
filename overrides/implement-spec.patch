@@ -1,0 +1,11 @@
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -1,7 +1,6 @@
+ ---
+ name: implement-spec
+-description: "Implement the result of /to-spec and /to-tickets in code."
+-disable-model-invocation: true
++description: Implement a spec and its tickets on a single integration branch, delegating each ticket to a fresh implementer subagent in its own worktree. Use when the user or a task brief asks to implement or build a whole spec that already has tickets.
+ ---
+ 
+ You have been provided a spec. This spec should have tickets associated with it, describing how to implement the spec.

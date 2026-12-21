@@ -1,41 +1,20 @@
 # Matt Pocock's skills in the studio
 
-The studio's process is built on [mattpocock/skills](https://github.com/mattpocock/skills). This file says which skill each phase uses, how agents run the ones marked user-only, and who stands in for "the user" when a skill asks them something.
+The studio's process is built on [mattpocock/skills](https://github.com/mattpocock/skills). This file says how they're installed, which skill each phase uses, and who stands in for "the user" when a skill asks them something.
 
 ## Install
 
-Every provider the studio uses needs the skills in its own harness.
+The studio uses Matt's skills as installed by this repo's `install.sh`, not his plugin. The script installs them from upstream into `~/.agents/skills` (which Claude Code and Codex both read) and patches the ones Matt marks user-only (`wayfinder`, `to-spec`, `to-tickets`, `implement-spec`, `implement`, `handoff`, `setup-matt-pocock-skills`) so agents can invoke them. Run it on every machine the studio runs on:
 
 ```sh
-# Claude Code
-claude plugin install mattpocock-skills@claude-plugins-official
-
-# Codex
-codex plugin marketplace add mattpocock/skills
-codex plugin add mattpocock-skills@mattpocock
-
-# Gemini CLI
-gemini skills install https://github.com/mattpocock/skills.git --path skills/engineering
-gemini skills install https://github.com/mattpocock/skills.git --path skills/productivity
+git clone git@github.com:jakewtaylor/skills.git && skills/install.sh
 ```
 
+Don't also install Matt's plugin (`mattpocock-skills@...`) in Claude Code or Codex. It would add a second, unpatched copy of each skill, still user-only.
+
+If an agent's Skill tool refuses one of these skills as user-only, the machine is running the plugin or an unpatched copy. Tell the CEO to run `install.sh` there.
+
 Then run `setup-matt-pocock-skills` once per project repo. The director does this when it founds the studio.
-
-## User-only skills
-
-Several of the skills (`wayfinder`, `to-spec`, `to-tickets`, `implement-spec`, `implement`, `setup-matt-pocock-skills`, `grill-me`, `grill-with-docs`) set `disable-model-invocation`, so an agent's Skill tool refuses them. An agent told to use one of them follows its SKILL.md directly:
-
-1. Try the Skill tool. If it refuses, find the file:
-
-   ```sh
-   find ~/.claude/plugins ~/.codex ~/.agents ~/.gemini -path '*/<skill>/SKILL.md' 2>/dev/null | head -1
-   ```
-
-2. Read it, and the files it links to, and follow it as written.
-
-The skills these call (`grilling`, `domain-modeling`, `research`, `tdd`, `code-review`, `prototype`) can be invoked normally.
-
-Put this instruction in every brief that names a user-only skill.
 
 ## Which skill each phase uses
 

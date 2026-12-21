@@ -5,16 +5,21 @@ set -euo pipefail
 
 repo="$(cd "$(dirname "$0")" && pwd)"
 
-# One entry per upstream skill: "<source> <skill>".
+# One entry per upstream source: "<source> <skill> [<skill>...]".
 upstream=(
   "cursor/plugins/pstack unslop"
+  # Matt Pocock's skills that the studio skill uses. The user-only ones are
+  # made model-invocable by their patches in overrides/, so studio agents can
+  # call them.
+  "mattpocock/skills wayfinder grilling domain-modeling to-spec to-tickets implement-spec implement tdd research code-review prototype diagnosing-bugs codebase-design handoff setup-matt-pocock-skills"
 )
 
 for entry in "${upstream[@]}"; do
-  read -r source skill <<<"$entry"
-  echo "Installing $skill from $source"
-  # Reinstalling overwrites the skill with a clean upstream copy.
-  npx -y skills add "$source" -g -y -s "$skill"
+  read -r source skills <<<"$entry"
+  read -ra skills <<<"$skills"
+  echo "Installing ${skills[*]} from $source"
+  # Reinstalling overwrites each skill with a clean upstream copy.
+  npx -y skills add "$source" -g -y -s "${skills[@]}"
 done
 
 # Without -a, `skills add -g` writes the files to ~/.agents/skills/<skill> and

@@ -22,8 +22,7 @@ Studio files: <$STUDIO absolute path>. Your log: <$STUDIO>/logs/<name>.md.
 
 <exact task, with links to the request, map, spec or ticket, and what "done" looks like>
 
-Use these skills: <skills>.
-<If any are user-only:> If the Skill tool refuses a skill because it's user-only, find its SKILL.md with `find ~/.claude/plugins ~/.codex ~/.agents ~/.gemini -path '*/<skill>/SKILL.md' 2>/dev/null | head -1`, read it and follow it as written.
+Use these skills, through your Skill tool: <skills>.
 
 ## When a skill asks the user
 

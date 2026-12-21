@@ -16,7 +16,7 @@ The studio is a division of Cavestone. Its projects live in the `cavestone-softw
 Read these when the step that needs them comes up:
 
 - [references/org-chart.md](references/org-chart.md): the teams, how many agents each, their models, lanes and stacks.
-- [references/matt-pocock-skills.md](references/matt-pocock-skills.md): which of Matt Pocock's skills each phase uses, how agents run the user-only ones, and who plays "the user" when a skill asks the user something.
+- [references/matt-pocock-skills.md](references/matt-pocock-skills.md): how Matt Pocock's skills are installed, which one each phase uses, and who plays "the user" when a skill asks the user something.
 - [references/devops.md](references/devops.md): how the devops team works with `cavestone-software/infra`.
 - `templates/`: the studio files, the brief every agent gets and the notice-board post.
 
@@ -45,9 +45,9 @@ Read the models the host offers when you start, and map them to the tiers in the
 
 ## Found a studio
 
-1. **Check the skills.** Every agent needs Matt Pocock's skills in its own harness. Check that `wayfinder`, `grilling`, `to-spec`, `to-tickets`, `tdd`, `research` and `code-review` are available. If they're missing, stop and give the CEO the install commands from [references/matt-pocock-skills.md](references/matt-pocock-skills.md), for each provider the studio will use.
+1. **Check the skills.** Every agent needs Matt Pocock's skills, installed and patched by this skills repo's `install.sh`. Check that `wayfinder`, `grilling`, `to-spec`, `to-tickets`, `implement-spec`, `tdd`, `research` and `code-review` are available and that you can invoke `wayfinder`. If any is missing or user-only, stop and tell the CEO to run `install.sh` (see [references/matt-pocock-skills.md](references/matt-pocock-skills.md)).
 2. **Set up the repo.** Propose a repo name in `cavestone-software` (private), and create it once the CEO agrees: `gh repo create cavestone-software/<name> --private --clone`. For an existing repo, work in its clone. Make sure the working tree is clean.
-3. **Configure the tracker.** Follow `setup-matt-pocock-skills` yourself (it's user-only, so read and follow its SKILL.md as described in the reference), with the CEO answering. Recommend GitHub issues on the project repo, the default triage labels and single-context domain docs. Then create the team labels: `team:backend`, `team:frontend`, `team:devops`.
+3. **Configure the tracker.** Run `setup-matt-pocock-skills` yourself, with the CEO answering. Recommend GitHub issues on the project repo, the default triage labels and single-context domain docs. Then create the team labels: `team:backend`, `team:frontend`, `team:devops`.
 4. **Write the studio files** from `templates/` and name the studio.
 5. **Hire the first team** (below): two product owners and one researcher. Hire builders when the first spec has tickets for them, and QA and devops when there's something to test or ship.
 6. **Commit** `studio/` and the tracker config as `[director] Found <studio name>`.
