@@ -2,7 +2,7 @@
 
 The studio is a division of Cavestone, so its projects deploy through Cavestone's infrastructure. The devops agent works in two places:
 
-- **The project repo:** CI workflows, Dockerfiles or build config, environment examples (`.env.example`, never real values), and deploy scripts.
+- **The monorepo's root:** the pnpm workspace, Turborepo config, root scripts, `packages/config/`, CI workflows in `.github/`, environment examples (`.env.example`, never real values) and deploy scripts. Devops scaffolds this when the studio is founded (see [monorepo.md](monorepo.md)). It sees the whole monorepo so it can build it, but treats the apps' code as a black box and asks their teams how they work.
 - **[`cavestone-software/infra`](https://github.com/cavestone-software/infra):** the OpenTofu repo that owns every Cavestone domain's DNS and servers. Clone it under `~/code/infra` (or reuse a clone there) and work on a branch.
 
 ## Before touching the infra repo
